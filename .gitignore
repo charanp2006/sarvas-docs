@@ -10,5 +10,5 @@
 
 # ignoring the github workflow temporarily until we have a better solution for GITHUB ACCOUNT BILLING
 
-/.github/
-/.github/workflows/
+# /.github/
+# /.github/workflows/
