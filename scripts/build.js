@@ -49,21 +49,11 @@ function navigation(active) {
 }
 function adjacent(p, next) {
   if (!p) return '';
-  return (
-    '<a class="' +
-    (next ? 'next' : 'prev') +
-    '" href="' +
-    p.path +
-    '">' +
-    (next ? '' : '←') +
-    '<span><small>' +
-    (next ? 'Next' : 'Previous') +
-    '</small>' +
-    esc(p.title) +
-    '</span>' +
-    (next ? '→' : '') +
-    '</a>'
-  );
+  const rel = next ? 'next' : 'prev';
+  const title = esc(p.title);
+  const label = next ? 'Next guide' : 'Previous guide';
+  const content = next ? title + icons.right : icons.right + title;
+  return `<a rel="${rel}" href="${p.path}" aria-label="${label}, ${title}">${content}</a>`;
 }
 function render(p, i) {
   const root = p === missing ? '/' : './' + '../'.repeat(p.path.split('/').length - 2);

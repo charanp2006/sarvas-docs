@@ -12,9 +12,14 @@ const types = {
   '.txt': 'text/plain',
   '.xml': 'application/xml',
 };
-const headers = JSON.parse(readFileSync('vercel.json')).headers[0].headers;
+const headers = {
+  'Content-Security-Policy': "default-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
+  'X-Content-Type-Options': 'nosniff',
+  'Referrer-Policy': 'no-referrer',
+  'Cache-Control': 'public, max-age=0, must-revalidate',
+};
 export const server = createServer((req, res) => {
-  for (const { key, value } of headers) res.setHeader(key, value);
+  for (const [key, value] of Object.entries(headers)) res.setHeader(key, value);
   const path = req.url.split('?')[0];
   if (/^\/[\w/-]+(?:\.html|\/)$/.test(path) && !path.includes('//')) {
     res.writeHead(308, { Location: path === '/index.html' ? '/' : path.replace(/\.html$|\/$/, '') || '/' });
