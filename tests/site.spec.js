@@ -89,8 +89,8 @@ test('wide guides fill the space between the sidebars and show product links', a
   await page.goto('/self-hosting/docker');
   const footer = page.getByRole('contentinfo');
   await expect(footer.getByRole('heading')).toHaveText(['Explore', 'Support']);
-  await expect(footer).toContainText('A product of chakralabs.studio');
-  await expect(footer.getByText('chakralabs.studio')).toHaveAttribute('href', 'https://chakralabs.studio/');
+  await expect(footer).toContainText('Product of ChakraHub Co.');
+  await expect(footer.getByRole('link', { name: 'ChakraHub Co.', exact: true })).toHaveAttribute('href', 'https://chakralabs.studio/');
   await expect(footer.getByText('SARVAS home')).toHaveAttribute('href', 'https://www.sarvas.tech/');
   expect((await page.locator('#side').boundingBox()).x).toBeLessThan(50);
   expect((await page.locator('article').boundingBox()).width).toBeGreaterThan(1100);
