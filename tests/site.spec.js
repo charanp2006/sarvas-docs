@@ -10,7 +10,7 @@ test('public HTML and deep links work without JavaScript', async ({ browser }) =
   const response = await page.goto('http://127.0.0.1:4191/self-hosting/docker');
   expect(response.status()).toBe(200);
   await expect(page.locator('h1')).toHaveText('Docker Compose');
-  await page.getByRole('link', { name: 'Quickstart', exact: true }).click();
+  await page.locator('#side').getByRole('link', { name: 'Quickstart', exact: true }).click();
   await expect(page.locator('h1')).toHaveText('Quickstart');
   expect((await page.goto('http://127.0.0.1:4191/missing/guide')).status()).toBe(404);
   await expect(page.locator('h1')).toHaveText('Page not found');
@@ -62,7 +62,7 @@ test('navigation targets, viewport fit and accessible controls', async ({ page }
         .poll(() => image.evaluate((img) => img.naturalHeight))
         .toBe(Number(await image.getAttribute('height')));
     }
-    for (const width of [320, 490, 850, 851, 1120, 1121, 1440]) {
+    for (const width of [320, 490, 850, 851, 1120, 1121, 1440, 1920]) {
       await page.setViewportSize({ width, height: 850 });
       expect(
         await page.evaluate(() => document.documentElement.scrollWidth),
@@ -82,4 +82,18 @@ test('navigation targets, viewport fit and accessible controls', async ({ page }
       expect(violations.map((v) => [v.id, v.nodes.map((n) => n.target)])).toEqual([]);
     }
   }
+});
+
+test('wide guides fill the space between the sidebars and show product links', async ({ page }) => {
+  await page.setViewportSize({ width: 1920, height: 1080 });
+  await page.goto('/self-hosting/docker');
+  const footer = page.getByRole('contentinfo');
+  await expect(footer.getByRole('heading')).toHaveText(['Explore', 'Support']);
+  await expect(footer).toContainText('A product of chakralabs.studio');
+  await expect(footer.getByText('chakralabs.studio')).toHaveAttribute('href', 'https://chakralabs.studio/');
+  await expect(footer.getByText('SARVAS home')).toHaveAttribute('href', 'https://www.sarvas.tech/');
+  expect((await page.locator('#side').boundingBox()).x).toBeLessThan(50);
+  expect((await page.locator('article').boundingBox()).width).toBeGreaterThan(1100);
+  const right = await page.locator('#right').boundingBox();
+  expect(right.x + right.width).toBeGreaterThan(1870);
 });

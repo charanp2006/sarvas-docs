@@ -63,7 +63,7 @@ function drawer(open) {
   document.body.classList.toggle('open', open);
   $('#shade').hidden = !open;
   menu.setAttribute('aria-expanded', String(open));
-  $('header').inert = $('main').inert = open;
+  $('header').inert = $('main').inert = $('footer').inert = open;
   if (open) {
     sidebar.setAttribute('role', 'dialog');
     sidebar.setAttribute('aria-modal', 'true');
