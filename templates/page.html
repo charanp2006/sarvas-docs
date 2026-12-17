@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}} · SARVAS Docs</title>
+<meta name="description" content="{{summary}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{title}} · SARVAS Docs">
+<meta property="og:description" content="{{summary}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{origin}}/assets/logo.png">
+<link rel="icon" href="{{root}}assets/logo.png">
+<link rel="stylesheet" href="{{root}}assets/site.css">
+<script src="{{root}}assets/theme.js"></script>
+<script defer src="{{root}}assets/site.js"></script>
+</head>
+<body data-page="{{path}}" data-root="{{root}}">
+<a href="#content" class="skip">Skip to content</a>
+<header><div class="wrap top flex">
+<button id="menu" class="icon js" aria-label="Menu" aria-controls="side" aria-expanded="false">{{menu}}</button>
+<a class="brand" href="/"><img src="{{root}}assets/logo.png" alt="">SARVAS <b>/</b> <span>Docs</span></a>
+<button class="search js" aria-label="Search documentation">{{search}}<span>Search documentation…</span><kbd>Ctrl K</kbd></button>
+<a class="github icon" href="{{repo}}" aria-label="GitHub repository">{{github}}</a>
+<button id="theme" class="icon js" aria-label="Dark theme" aria-pressed="false">{{moon}}{{sun}}</button>
+<a class="btn" href="https://www.sarvas.tech/">Open app {{external}}</a>
+</div></header>
+<div id="shade" hidden></div>
+<div class="wrap layout">
+<aside id="side" aria-label="Documentation">
+<button class="icon dismiss" aria-label="Close navigation">{{close}}</button>
+<nav aria-label="Guides">{{nav}}</nav>
+</aside>
+<main id="content" tabindex="-1">
+<details id="mobile"><summary>On this page</summary><nav class="outline" aria-label="Sections">{{outline}}</nav></details>
+<article>
+<div class="crumb flex">{{group}} {{right}} <span>{{title}}</span></div>
+<h1 id="overview">{{title}}</h1>
+<p class="lead">{{summary}}</p>
+{{html}}
+<div class="end">{{updated}} <a href="{{repo}}/issues/new">{{flag}} Report an issue</a></div>
+<nav class="pager" aria-label="Adjacent guides">{{pager}}</nav>
+</article>
+</main>
+<aside id="right" aria-label="Page navigation">
+<div class="label">On this page</div><nav class="outline" aria-label="Sections">{{outline}}</nav>
+<div class="extras"><a href="{{repo}}">{{github}}View on GitHub</a>
+<a href="{{repo}}/issues/new">{{flag}}Report an issue</a></div>
+</aside>
+</div>
+<dialog aria-label="Search documentation">
+<div class="flex">{{search}}<input aria-label="Search articles" placeholder="Search documentation…" autocomplete="off" maxlength="120"><button class="icon" aria-label="Close search">{{close}}</button></div>
+<div role="status" id="count"></div><div id="results"></div>
+</dialog>
+</body></html>

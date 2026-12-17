@@ -1,2 +1,14 @@
 # Local planning notes and GitHub issue artifacts
 /docs/
+/node_modules/
+/dist/
+/test-results/
+/playwright-report/
+.vercel/
+.env*
+
+
+# ignoring the github workflow temporarily until we have a better solution for GITHUB ACCOUNT BILLING
+
+/.github/
+/.github/workflows/
