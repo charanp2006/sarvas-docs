@@ -1,0 +1,29 @@
+<svg class="art" viewBox="0 0 760 224" role="img" aria-label="A GitHub repository connects through SARVAS to a pull request for review">
+<defs>
+<pattern id="grid" width="36" height="20" patternUnits="userSpaceOnUse"><path d="M0 0L36 20M0 20L36 0" stroke="#a8b2eb" opacity=".32" stroke-width=".75"/></pattern>
+<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#f5f7ff"/><stop offset="1" stop-color="#e1e6ff"/></linearGradient>
+<linearGradient id="blue" x2=".8" y2="1"><stop stop-color="#788aff"/><stop offset="1" stop-color="#273ad7"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#e6ebff"/><stop offset=".5" stop-color="#c1ccff"/><stop offset=".501" stop-color="#99abfa"/><stop offset="1" stop-color="#c8d2ff"/></linearGradient>
+<path id="face" d="M-70 -6 -11 -39Q0 -45 11 -39L70 -6Q81 0 70 6L11 39Q0 45 -11 39L-70 6Q-81 0 -70 -6Z"/>
+<path id="lip" d="M-75.5 0V11Q-76 15 -70 18L-11 51Q0 57 11 51L70 18Q76 15 75.5 11V0Z"/>
+<g id="base" stroke="#899cec" stroke-width="1.2"><use href="#lip" fill="url(#edge)"/><use href="#face" fill="#fbfcff"/></g>
+<g id="pin"><circle r="5" fill="#fff" stroke="#485be4" stroke-width="2"/></g>
+<g id="star"><path d="M0 -9Q1 -1 8 0Q1 1 0 9Q-1 1 -8 0Q-1 -1 0 -9" fill="#5366ed"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H760V224H0Z"/><path fill="url(#grid)" d="M0 0H760V224H0Z"/>
+<g fill="none" stroke="#7488f0" stroke-width="1.5" stroke-dasharray="5 5">
+<path d="M-6 60L150 146 257 87 380 155 503 87 610 146 767 59M32 224L150 158M610 158L730 225M380 170V224M248 -2L380 72 512 -2"/>
+</g>
+<path d="M148 100L235 148Q247 155 260 148L380 81 500 148Q513 155 525 148L612 100" fill="none" stroke="#4156e5" stroke-width="3"/>
+<use href="#pin" x="247" y="151"/><use href="#pin" x="513" y="151"/><use href="#pin" x="257" y="87"/><use href="#pin" x="503" y="87"/>
+<g transform="translate(150 99)"><use href="#face" y="33" fill="#4562d9" opacity=".14"/><use href="#base" y="14"/><use href="#base"/>
+<g transform="translate(-26 -25) scale(3.25)" fill="#202b63"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" /></g></g>
+<g transform="translate(610 99)"><use href="#face" y="33" fill="#4562d9" opacity=".14"/><use href="#base" y="14"/><use href="#base"/>
+<g fill="none" stroke="#3447ce" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="-15" cy="-16" r="5"/><circle cx="-15" cy="16" r="5"/><circle cx="15" cy="16" r="5"/><path d="M-15 -11V11M15 11V-7Q15 -15 7 -15H1M7 -21L1 -15L7 -9"/></g></g>
+<g transform="translate(380 84) scale(1.24)"><use href="#face" y="43" fill="#4760cd" opacity=".16"/><use href="#base" y="28"/><use href="#base" y="14"/>
+<use href="#lip" fill="#2639c3" stroke="#2336b8"/><use href="#face" fill="url(#blue)" stroke="#3349da"/>
+<path d="M0 -29Q2 -4 32 0Q2 4 0 29Q-2 4 -32 0Q-2 -4 0 -29M24 -24Q25 -16 34 -15Q25 -14 24 -6Q23 -14 14 -15Q23 -16 24 -24" fill="#fff"/></g>
+<use href="#star" x="63" y="145"/><use href="#star" x="280" y="43"/><use href="#star" x="469" y="57"/><use href="#star" x="689" y="155"/>
+<g fill="#38468e" font-family="Mono,monospace" font-size="13" text-anchor="middle" letter-spacing="1.6"><text x="150" y="196">GITHUB</text><text x="380" y="211">SARVAS</text><text x="610" y="196">PULL REQUEST</text></g>
+</svg>

@@ -1,2 +1,8 @@
 # Local planning notes and GitHub issue artifacts
 /docs/
+/node_modules/
+/dist/
+/test-results/
+/playwright-report/
+.vercel/
+.env*
