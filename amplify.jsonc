@@ -1,0 +1,27 @@
+{
+  "name": "sarvas-docs",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  "routes": {
+    "/quickstart": { "to": "/quickstart.html" },
+    "/connect-github": { "to": "/connect-github.html" },
+    "/repository-rules": { "to": "/repository-rules.html" },
+    "/ask": { "to": "/ask.html" },
+    "/build": { "to": "/build.html" },
+    "/approvals": { "to": "/approvals.html" },
+    "/readme": { "to": "/readme.html" },
+    "/tasks": { "to": "/tasks.html" },
+    "/permissions": { "to": "/permissions.html" },
+    "/models": { "to": "/models.html" },
+    "/billing": { "to": "/billing.html" },
+    "/api": { "to": "/api.html" },
+    "/self-hosting": { "to": "/self-hosting.html" },
+    "/self-hosting/docker": { "to": "/self-hosting/docker.html" },
+    "/security": { "to": "/security.html" },
+    "/troubleshooting": { "to": "/troubleshooting.html" },
+    "/faq": { "to": "/faq.html" }
+  }
+}
