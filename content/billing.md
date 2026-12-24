@@ -6,7 +6,7 @@ icon: wallet
 aliases: cost pricing tokens checkout pending payment wallet refund
 summary: Check the cost of hosted AI, track a purchase and avoid paying twice when a confirmation is delayed.
 status: published
-updated: 2026-12-17
+updated: 2026-12-24
 ---
 
 ## Before spending credits
@@ -26,6 +26,8 @@ A request estimate helps limit the size of your instructions. Actual use may inc
 3. Confirm the transaction in **Recent activity** and check the balance before starting another purchase.
 
 If the payment succeeded but credits are missing, contact the operator privately with the payment reference. Never post card details or keys in a public issue.
+
+On the hosted site, checkout and card details are handled by Razorpay or Dodo Payments. SARVAS stores the checkout and payment identifiers, amount and token usage associated with the account.
 
 ## Which key pays?
 
