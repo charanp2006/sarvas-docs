@@ -21,6 +21,19 @@ Open http://127.0.0.1:4173 and restart after edits. To preview offline, run `npm
 4. For an illustration, review the screenshot, put it in `assets/`, and add its filename and pixel dimensions to `screenshots` in `scripts/content.js`. Use `![Descriptive alternative](filename.png)`. The current examples show the SARVAS UI with synthetic data.
 5. Check the built article, its links and local search. Changes to the shared layout belong in `templates/page.html`, `styles/site.css` and `scripts/site.js`.
 
+## Keep the docs aligned with SARVAS
+
+When a feature, workflow, URL, product name or visual branding is added or changed on `https://www.sarvas.tech`, update the corresponding public guide and shared layout in this repository in the same change when possible. Review the live app and `docs.sarvas.tech` for:
+
+- new or renamed features and settings
+- changed navigation, actions or redirect targets
+- supported authentication and GitHub workflows
+- API routes and billing behavior
+- self-hosted deployment requirements
+- footer, product branding and external links
+
+Document only user-visible behavior and verified public endpoints. Preserve synthetic screenshots and redact credentials, private repository names and account data. Add or update the guide's `updated` date, navigation, search aliases and tests when applicable.
+
 ## Verify before merging
 
 ```sh
